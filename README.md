@@ -2,18 +2,22 @@
 
 <h2>👨‍💻 Software Development Projects:</h2>
 - <b>Web Apps (React js, NodeJS, Flutter, Next js, HTML, Bootstrap 5 and Machine Learning Components)</b>
-  - [Crop Management System](https://github.com/joshmadakor1/4chan-Image-Analysis-Middleware-C964)
-  - [Event Management System]()
-  - [AI fitness assistant]()
-  - [Psychology game]()
-  - [Food Fusion]()
+  - [Crop Management System](https://github.com/JoseJohn05/CropManangementSystem)
+  - [Event Management System](https://github.com/JoseJohn05/Ndago_Events)
+  - [AI fitness assistant](https://github.com/JoseJohn05/AI-Fitness-App)
+  - [Psychology game](https://github.com/JoseJohn05/psychology-game)
+  - [Food Fusion](https://github.com/JoseJohn05/Food_Fusion)
+  - [gsap-macbook-landing](https://github.com/JoseJohn05/gsap-macbook-landing)
 - <b>C# (.NET Desktop Applications)</b>
-  - [Futuristic Apocalyptic game](https://github.com/joshmadakor1/EncrypterPOC)
-  - [Fitness Tracking System](https://github.com/joshmadakor1/DecrypterPOC)
-  - [Calculator](https://github.com/joshmadakor1/Key-Logger-With-Email)
+  - [Futuristic Apocalyptic game](https://github.com/JoseJohn05/The_Chronology_Project_Blantyre)
+  - [Fitness Tracking System]()
+  - [Calculator]()
   - [Bakery Delivery system]()
 - <b>Kotlin</b>
-  - [Fitness Tracker ](https://github.com/joshmadakor1/Package-Delivery-Pathfinding-Algorithm)
+  - [Fitness Tracker ]()
+- <b>Python apps</b>
+  - [Archeology Simulation](https://github.com/JoseJohn05/Archaeo-Sim)
+  - [Cardio Surgery AI Simulator](https://github.com/JoseJohn05/Life-Cycle)
 
 
 <h2> 🤳 Connect with me:</h2>
